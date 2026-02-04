@@ -1,0 +1,19 @@
+# AI Door Lock Agent - Facial Recognition Access Control
+# Required Python packages and their versions
+
+# Core computer vision and face recognition
+opencv-python>=4.8.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Face recognition (Windows-compatible)
+# Note: face-recognition and dlib may require Visual Studio Build Tools on Windows
+# Alternative: Use conda instead of pip for these packages
+face-recognition>=1.3.0
+
+# Optional: For better performance and additional features
+# opencv-contrib-python>=4.8.0.0  # Uncomment for additional OpenCV features
+
+# Development and debugging (optional)
+# matplotlib>=3.7.0  # For plotting and visualization
+# scipy>=1.11.0      # For advanced mathematical operations
